@@ -1,6 +1,6 @@
-name = input("Enter the input : ")  
+list = []
 for i in range (1,4):
-    list = []
+    name = input("Enter the input : ")  
     list.append({name})
 
 print (list)
